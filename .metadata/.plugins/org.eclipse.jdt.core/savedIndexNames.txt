@@ -1,0 +1,11 @@
+INDEX VERSION 1.134+V:\Lectures\sem4\FSAD\.metadata\.plugins\org.eclipse.jdt.core
+1837152637.index
+193700590.index
+1967090683.index
+2225198570.index
+1773679513.index
+1865797976.index
+2896747425.index
+372662033.index
+3812465594.index
+581030930.index
